@@ -6,7 +6,7 @@ public class RemoveDuplicates{
 
     public static void main(String[] args){
 
-        //Build Linked List
+        //Build Linked List // Test Case
         Node head = new Node(1);
         head.next = new Node(2);
         head.next.next = new Node(2);

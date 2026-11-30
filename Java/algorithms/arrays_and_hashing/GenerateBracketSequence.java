@@ -3,6 +3,7 @@ import java.util.List;
 import java.util.ArrayList;
 //HackerRank - Generate Valid Angle Bracket Sequences
 // Given n, return all valid sequences of n pairs of '<' and '>' with proper nesting.
+//Constraints: n is 0 to 12 
 
 public class GenerateBracketSequence{
 
